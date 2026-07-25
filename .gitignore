@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# pre-commit review guard marker (로컬 상태, 커밋 대상 아님)
+.claude/.review-passed
+.claude/settings.local.json
+
+# phase execution outputs
+phases/**/phase*-output.json
+phases/**/step*-output.json
